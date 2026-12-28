@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Forever ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 35px 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        radial-gradient(circle at top, #71313f, transparent 55%),
+        linear-gradient(135deg, #210d16, #451521, #1c0b13);
+    font-family: 'Cormorant Garamond', serif;
+    color: #f5e5c5;
+    overflow-x: hidden;
+}
+
+.card {
+    width: 100%;
+    max-width: 720px;
+    padding: 55px 38px;
+    text-align: center;
+    background: linear-gradient(145deg, #4b1b2a, #30111d);
+    border: 1px solid #c9a66b;
+    outline: 1px solid #8d6840;
+    outline-offset: 8px;
+    box-shadow: 0 20px 70px #00000080;
+    position: relative;
+    z-index: 2;
+}
+
+.card::before {
+    content: "";
+    position: absolute;
+    inset: 12px;
+    border: 1px solid #a78351;
+    pointer-events: none;
+}
+
+.crown {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.small-title {
+    font-size: 14px;
+    letter-spacing: 5px;
+    color: #d7b77d;
+}
+
+h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 72px;
+    font-weight: normal;
+    color: #e7c78d;
+    margin: 20px 0;
+    text-shadow: 0 0 20px #d6ad6940;
+}
+
+.heart {
+    font-size: 85px;
+    color: #e4bd78;
+    margin: 10px 0 20px;
+    animation: heartbeat 1.5s infinite;
+    text-shadow: 0 0 25px #d8aa644d;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.13); }
+}
+
+.message {
+    font-size: 22px;
+    line-height: 1.9;
+    text-align: center;
+    margin: 20px auto;
+    max-width: 580px;
+    color: #f5e8d1;
+}
+
+.divider {
+    color: #d8b778;
+    letter-spacing: 10px;
+    font-size: 22px;
+    margin: 25px 0;
+}
+
+.final-words {
+    font-family: 'Great Vibes', cursive;
+    font-size: 47px;
+    color: #e8c88e;
+    margin-top: 25px;
+}
+
+.signature {
+    font-family: 'Great Vibes', cursive;
+    font-size: 36px;
+    color: #d9b879;
+    margin-top: 20px;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 13px 32px;
+    border: 1px solid #d8b778;
+    border-radius: 30px;
+    background: #d8b778;
+    color: #351321;
+    text-decoration: none;
+    font-size: 18px;
+    transition: .3s;
+}
+
+.back:hover {
+    background: #f3dfb4;
+    transform: translateY(-4px);
+}
+
+.decoration {
+    position: fixed;
+    top: -30px;
+    color: #e4c28b;
+    font-size: 21px;
+    animation: fall linear infinite;
+    pointer-events: none;
+    z-index: 1;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(360deg);
+    }
+}
+
+@media(max-width: 500px) {
+    .card {
+        padding: 42px 22px;
+    }
+
+    h1 {
+        font-size: 53px;
+    }
+
+    .message {
+        font-size: 19px;
+    }
+
+    .final-words {
+        font-size: 36px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="crown">👑</div>
+
+    <div class="small-title">
+        THE LAST PAGE OF OUR LITTLE WORLD
+    </div>
+
+    <h1>Our Forever</h1>
+
+    <div class="heart">♥</div>
+
+    <div class="message">
+        And here we are, at the last page of this little world I made with all my love. But Babe, this isn't really an ending. It's just a tiny collection of feelings that I wanted you to see, a little reminder of how much you mean to me. Every page, every word, every little detail was made with you in my heart. I don't know what every chapter of our future will look like, but I know one thing: I want you in it. I want more memories, more laughter, more growing together, and a thousand ordinary days that become extraordinary just because they are ours. Whenever life gets busy or distance feels too big, come back to this little world and remember that you have someone who loves you, believes in you, and keeps choosing you. This website may have a final page, but my love for you doesn't have a final chapter. I love you, my forever love. ❤️
+    </div>
+
+    <div class="divider">✦ ♡ ✦</div>
+
+    <div class="final-words">
+        To you, my Babe. Always.
+    </div>
+
+    <div class="signature">
+        With all my love, forever yours ♡
+    </div>
+
+    <a href="welcome.html" class="back">
+        ♡ Back to Our Little World
+    </a>
+
+</div>
+
+<script>
+for (let i = 0; i < 25; i++) {
+    let item = document.createElement("div");
+
+    item.className = "decoration";
+    item.innerHTML = ["✦", "♡", "✨", "❋"][i % 4];
+
+    item.style.left = Math.random() * 100 + "vw";
+    item.style.animationDuration =
+        (7 + Math.random() * 8) + "s";
+    item.style.animationDelay =
+        Math.random() * 8 + "s";
+
+    document.body.appendChild(item);
+}
+</script>
+
+</body>
+</html>

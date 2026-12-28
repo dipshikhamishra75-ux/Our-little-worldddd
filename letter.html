@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Letter For My Babe ❤️</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 30px 15px;
+    background: linear-gradient(135deg, #fff5e3, #efd8b5, #fff8e9);
+    font-family: Georgia, serif;
+    color: #63352f;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+}
+
+.small-title {
+    color: #a47b43;
+    letter-spacing: 4px;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+h1 {
+    color: #702d36;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #98734e;
+    font-style: italic;
+    margin-bottom: 35px;
+}
+
+.envelope {
+    position: relative;
+    width: 230px;
+    height: 155px;
+    background: #a94d53;
+    margin: 55px auto 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 12px 25px #79513b40;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.4s;
+}
+
+.envelope:hover {
+    transform: scale(1.06);
+}
+
+.envelope::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-left: 115px solid transparent;
+    border-right: 115px solid transparent;
+    border-top: 90px solid #c76d6b;
+}
+
+.heart {
+    color: #fff0d7;
+    font-size: 50px;
+    z-index: 2;
+    margin-top: 20px;
+}
+
+.click-text {
+    color: #98734e;
+    font-style: italic;
+    animation: glow 2s infinite;
+}
+
+@keyframes glow {
+    50% { opacity: 0.4; }
+}
+
+.letter {
+    display: none;
+    background: #fffaf0;
+    padding: 35px 30px;
+    margin-top: 30px;
+    border: 2px solid #c49a58;
+    border-radius: 12px;
+    box-shadow: 0 12px 35px #785d4140;
+    text-align: left;
+    line-height: 2;
+    animation: appear 1.2s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.letter h2 {
+    color: #702d36;
+    text-align: center;
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.letter p {
+    font-size: 16px;
+    margin-bottom: 22px;
+}
+
+.signature {
+    text-align: right;
+    color: #702d36;
+    font-style: italic;
+    font-size: 19px;
+    margin-top: 35px;
+}
+
+.divider {
+    text-align: center;
+    color: #a94d53;
+    letter-spacing: 8px;
+    margin: 25px 0;
+}
+
+.back {
+    display: inline-block;
+    margin: 30px auto;
+    padding: 12px 27px;
+    border: 1px solid #a47b43;
+    border-radius: 30px;
+    color: #702d36;
+    text-decoration: none;
+    background: #fffaf0;
+    transition: 0.3s;
+}
+
+.back:hover {
+    background: #702d36;
+    color: white;
+}
+
+.floating {
+    position: fixed;
+    bottom: -30px;
+    color: #a94d53;
+    animation: float 8s linear forwards;
+    pointer-events: none;
+    z-index: -1;
+}
+
+@keyframes float {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@media(max-width: 500px) {
+    h1 {
+        font-size: 29px;
+    }
+
+    .letter {
+        padding: 25px 20px;
+    }
+
+    .letter p {
+        font-size: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="small-title">
+        A LITTLE PIECE OF MY HEART
+    </div>
+
+    <h1>For My Babe ❤️</h1>
+
+    <div class="subtitle">
+        A thousand feelings, one special person.
+    </div>
+
+    <div class="envelope" id="envelope"
+         onclick="openLetter()">
+        <div class="heart">♥</div>
+    </div>
+
+    <div class="click-text" id="hint">
+        Open this little piece of my heart 💌
+    </div>
+
+    <div class="letter" id="letter">
+
+        <h2>My Forever Love , ❤️</h2>
+
+        <p>
+        Sometimes I wish you could see yourself through my eyes,
+        even for just a minute. Maybe then you would understand
+        why you mean so much to me, why your existence makes
+        such a difference in my life, and why no matter how
+        ordinary a day is, having you in my life makes it feel
+        special. I don't think I have enough words to explain
+        what you are to me. You have become such a beautiful
+        part of my life that I cannot imagine my world without
+        the thought of you in it. You are not just someone I
+        fell in love with; you are someone my heart has grown
+        attached to in ways I never knew were possible.
+        </p>
+
+        <p>
+        I know I am not always the easiest person to understand.
+        Sometimes I have so many feelings inside me that I don't
+        even know how to express them properly. Sometimes I
+        become quiet, sometimes I get emotional, sometimes I
+        overthink little things, and sometimes my words fail
+        to explain what my heart is actually trying to say.
+        But beneath all of that, there is one thing that never
+        changes: I LOVE YOU. I love you even on the days when
+        we don't understand each other perfectly. I love you
+        when conversations are short, when life gets busy,
+        when distance makes everything feel difficult, and
+        when all I want is a little more of you.
+        </p>
+
+        <p>
+        Babe, do you know what I secretly wish for? I wish for
+        a future where loving each other doesn't have to happen
+        through phone screens and waiting for the right time
+        to talk. I wish for ordinary days with you, days where
+        nothing extraordinary happens but I still get to share
+        them with you. I want to know how your day went, listen
+        to all the little things you have to tell me, celebrate
+        your smallest achievements, support you through your
+        difficult days and watch you become everything you
+        dream of becoming.
+        </p>
+
+        <p>
+        I want to experience life with you, not just its
+        beautiful moments but also its difficult chapters.
+        I don't expect a perfect relationship or a perfect
+        life. I just want something real, something where we
+        keep understanding each other, keep making efforts
+        and keep choosing one another. I want us to build
+        something that distance, misunderstandings and
+        difficult days cannot easily break.
+        </p>
+
+        <p>
+        And my love, I hope you never feel that you have to be
+        perfect for me. I don't need you to have all the answers
+        or to make every day magical. I want the real you.
+        The tired you, the quiet you, the happy you, the version
+        of you that sometimes doesn't know what to say.
+        I want to understand you beyond your words. I want to
+        be someone you can be yourself with, someone whose
+        presence feels comforting rather than demanding.
+        Your dreams matter to me. Your happiness matters to me.
+        And the person you are becoming matters to me more
+        than I can explain.
+        </p>
+
+        <p>
+        There is something I want you to know, babe:
+        I don't just love the idea of having a boyfriend.
+        I love having YOU in my life. I love that you are
+        the person I want to tell my little stories to,
+        the person I want to share my happiness with, and
+        the person I imagine in the future I quietly dream
+        about. If I could make one promise, it would be that
+        I will keep trying to love you better, understand you
+        better and never stop appreciating the person you are.
+        </p>
+
+        <p>
+        I know we will have days when things aren't easy,
+        but I hope we never forget that we are on the same side.
+        I want us to grow together rather than grow apart.
+        I want us to become better for ourselves and for each
+        other. I want a love that doesn't disappear when life
+        becomes difficult, a love that keeps finding reasons
+        to stay, understand and grow.
+        </p>
+
+        <p>
+        If one day you ever wonder how much you mean to me,
+        come back to this letter. Read it on an ordinary day,
+        on a difficult day, or on a day when you need a reminder
+        that someone in this world loves you with her whole
+        heart. That someone is me. I may not always find the
+        perfect words, and I may not always express my feelings
+        the way I wish I could, but please never doubt that
+        my love for you is real.
+        </p>
+
+        <p>
+        I don't know exactly what every tomorrow will look
+        like, but I know who I want in the future I dream of.
+        I want you in my happy moments, my ordinary moments,
+        my celebrations, my little adventures and all those
+        quiet moments that make life beautiful.
+        I want to keep making memories with you and one day
+        look back at everything we have overcome with a smile.
+        </p>
+
+        <div class="divider">♥ ♥ ♥</div>
+
+        <p>
+        And finally, babe, if there is one thing I want you
+        to carry in your heart after reading this, it is this:
+        You are deeply loved. You are precious to me.
+        You are my favourite person, my love and my world.
+        No letter could ever contain everything I feel for you.
+        But I hope these words give you even a little glimpse
+        of the love I carry for you every single day.
+        </p>
+
+        <div class="signature">
+            Forever your girl,<br>
+            Your biggest lover,<br>
+            Your biggest supporter,<br>
+            The girl who loves you endlessly. ❤️
+        </div>
+
+    </div>
+
+    <a href="welcome.html" class="back">
+        ← Back to Our Little World
+    </a>
+
+</div>
+
+<script>
+
+function openLetter() {
+    document.getElementById("envelope").style.display = "none";
+    document.getElementById("hint").style.display = "none";
+    document.getElementById("letter").style.display = "block";
+}
+
+function createHeart() {
+    const heart = document.createElement("div");
+
+    heart.className = "floating";
+    heart.innerHTML = Math.random() > 0.5 ? "♥" : "✿";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 18) + "px";
+    heart.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 10000);
+}
+
+setInterval(createHeart, 700);
+
+</script>
+
+</body>
+</html>
