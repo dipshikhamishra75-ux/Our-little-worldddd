@@ -3,188 +3,75 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Welcome to Our Little World ♡</title>
+<title>Our Little World</title>
 
 <style>
 * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
 }
 
 body {
+    margin: 0;
     min-height: 100vh;
-    overflow-x: hidden;
     font-family: Georgia, serif;
-    background: linear-gradient(
-        135deg,
-        #fff5df,
-        #f8e6c3,
-        #efd3a3,
-        #fff0d5
-    );
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 30px 15px;
-}
-
-/* Floating butterflies and hearts */
-.decoration {
-    position: fixed;
-    top: -60px;
-    pointer-events: none;
-    z-index: 1;
-    animation: floatDown var(--speed) linear infinite;
-    animation-delay: var(--delay);
-    opacity: 0.8;
-}
-
-@keyframes floatDown {
-    0% {
-        transform: translateY(-10vh) translateX(0) rotate(0deg);
-    }
-    50% {
-        transform: translateY(55vh) translateX(45px) rotate(20deg);
-    }
-    100% {
-        transform: translateY(115vh) translateX(-35px) rotate(-20deg);
-    }
-}
-
-/* Main welcome card */
-.container {
-    position: relative;
-    z-index: 5;
-    width: 100%;
-    max-width: 750px;
-    padding: 55px 30px;
+    background: linear-gradient(135deg, #f8e9cf, #e8c99e, #f6e5cb);
+    color: #632332;
     text-align: center;
-    background: linear-gradient(
-        145deg,
-        #fffdf5,
-        #fff0d4,
-        #f9e5c0
-    );
-    border: 2px solid #c69b54;
-    border-radius: 30px;
-    box-shadow: 0 15px 40px #96704430;
-    animation: appear 1.3s ease;
+    padding: 35px 18px;
 }
 
-@keyframes appear {
-    from {
-        opacity: 0;
-        transform: translateY(35px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
+.container {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 35px 22px;
+    background: rgba(255, 250, 239, 0.85);
+    border: 2px solid #b58a53;
+    border-radius: 22px;
+    box-shadow: 0 10px 35px rgba(85, 39, 34, 0.15);
 }
 
-.crown {
-    font-size: 48px;
-    color: #bd914b;
-    margin-bottom: 15px;
-}
-
-.top-decoration {
-    color: #bd914b;
-    font-size: 25px;
-    letter-spacing: 8px;
-    margin-bottom: 20px;
+.heart {
+    font-size: 55px;
+    margin-bottom: 10px;
 }
 
 h1 {
-    font-size: clamp(32px, 7vw, 50px);
-    color: #800020;
-    margin-bottom: 20px;
+    font-size: 36px;
+    margin: 10px 0;
+    color: #702638;
 }
 
-.message {
-    max-width: 550px;
-    margin: 0 auto;
-    color: #987348;
+.subtitle {
     font-size: 17px;
-    line-height: 2;
+    line-height: 1.8;
+    color: #795b43;
+    margin-bottom: 28px;
 }
 
-.love-symbol {
-    font-size: 45px;
-    margin: 25px 0;
-    animation: heartbeat 1.6s infinite;
-}
-
-@keyframes heartbeat {
-    0%, 100% { transform: scale(1); }
-    50% { transform: scale(1.18); }
-}
-
-.divider {
-    color: #bd914b;
-    font-size: 22px;
-    margin: 25px 0;
-}
-
-/* Navigation buttons */
-.buttons {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
-    margin-top: 30px;
-}
-
-.nav-button {
-    display: inline-block;
+.section {
+    display: block;
     text-decoration: none;
-    padding: 16px 23px;
-    border-radius: 30px;
-    background: linear-gradient(
-        135deg,
-        #d3ad70,
-        #a9793f
-    );
-    color: white;
-    font-size: 14px;
-    letter-spacing: 1px;
+    color: #702638;
+    background: #f2dfc2;
+    border: 1px solid #bd9564;
+    border-radius: 13px;
+    padding: 16px;
+    margin: 13px auto;
+    max-width: 420px;
+    font-size: 18px;
     transition: 0.3s;
-    box-shadow: 0 5px 12px #a47c4b30;
 }
 
-.nav-button:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 20px #a47c4b50;
-}
-
-.gallery-button {
-    background: linear-gradient(
-        135deg,
-        #a9793f,
-        #800020
-    );
+.section:hover {
+    background: #702638;
+    color: #fff3df;
+    transform: translateY(-3px);
 }
 
 .footer {
-    color: #ad8a5e;
-    font-size: 13px;
-    margin-top: 40px;
-}
-
-@media (max-width: 480px) {
-    .container {
-        padding: 40px 20px;
-    }
-
-    .message {
-        font-size: 15px;
-    }
-
-    .nav-button {
-        width: 100%;
-    }
+    margin-top: 30px;
+    font-size: 15px;
+    color: #896b53;
 }
 </style>
 </head>
@@ -193,96 +80,41 @@ h1 {
 
 <div class="container">
 
-    <div class="crown">♛</div>
+    <div class="heart">♥</div>
 
-    <div class="top-decoration">
-        ✦ ❦ ✦
-    </div>
+    <h1>Welcome to Our Little World</h1>
 
-    <h1>Welcome, My Love ♡</h1>
-
-    <p class="message">
-        You have finally entered our little world.
-
-        <br><br>
-
-        This is not just a website.
-        It is a little collection of our story,
-        our memories and all the love
-        that makes us special.
-
-        <br><br>
-
-        Every little corner here belongs to us.
-        Take your time, my love.
-        There is so much waiting for you.
+    <p class="subtitle">
+        A little place made with all my love, just for you.
+        Every page holds a piece of my heart.
+        Take your time and explore our little world, babe.
     </p>
 
-    <div class="love-symbol">♥</div>
+    <a class="section" href="memories.html">
+        ♡ Our Memories
+    </a>
 
-    <div class="divider">
-        ✧ ───── ❦ ───── ✧
-    </div>
+    <a class="section" href="letter.html">
+        ♡ A Letter From My Heart
+    </a>
 
-    <p class="message">
-        Ready to explore our little kingdom?
-    </p>
+    <a class="section" href="reasons.html">
+        ♡ Reasons I Love You
+    </a>
 
-    <div class="buttons">
+    <a class="section" href="missyou.html">
+        ♡ When I Miss You
+    </a>
 
-        <a href="memories.html" class="nav-button">
-            ♡ OUR MEMORIES
-        </a>
-
-        </a>
-
-        <a href="index.html" class="nav-button">
-            ♡ BACK TO HOME
-        </a>
-
-    </div>
+    <a class="section" href="forever.html">
+        ♡ Our Forever
+    </a>
 
     <div class="footer">
-        Forever yours, in every little universe ♡
+        Made with endless love ♥
     </div>
 
 </div>
-
-<script>
-
-/* Floating butterflies and hearts */
-const decorations = [
-    "🦋", "♡", "🦋", "♥", "✨",
-    "🦋", "♡", "🌼", "🦋", "✦",
-    "♥", "🦋", "♡", "✨", "🦋"
-];
-
-decorations.forEach((symbol, index) => {
-
-    const item = document.createElement("div");
-
-    item.className = "decoration";
-    item.innerText = symbol;
-
-    item.style.left = Math.random() * 100 + "vw";
-
-    item.style.fontSize =
-        (22 + Math.random() * 20) + "px";
-
-    item.style.setProperty(
-        "--speed",
-        (9 + Math.random() * 10) + "s"
-    );
-
-    item.style.setProperty(
-        "--delay",
-        (-Math.random() * 15) + "s"
-    );
-
-    document.body.appendChild(item);
-});
-
-</script>
 
 </body>
 </html>
